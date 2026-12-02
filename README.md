@@ -1,12 +1,14 @@
-# Snuhy Career Studio
+# Snuhy Career Studio — Resume & ATS Agent Skills for Claude, ChatGPT, and Codex
+
+150 open-source **resume and ATS Agent Skills** for **Claude**, **ChatGPT**, and **Codex**. Build Arabic and English CVs, check what a resume parser can read, match job requirements to experience, and practice interviews.
 
 إضافة مفتوحة المصدر تضم **150 مهارة** لتصميم السي في ومراجعته، والبحث عن وظائف مناسبة، والتدريب على المقابلات. تقدر تستخدمها لنفسك أو تقدّم بيها خدمة تصميم وفحص للعملاء. [كتالوج المهارات](SKILLS.md)
 
-Open-source career skills for Arabic and English resumes, job matching, mock interviews, and professional client audits.
+Install the full plugin in ChatGPT or Claude. Use individual `SKILL.md` files in **Perplexity Computer (Perplexity AI)** and other [Agent Skills clients](docs/install/compatibility.md).
 
 مشروع مفتوح المصدر من [سنوحي](https://snuhy.com/).
 
-[تحميل الإصدار v0.1.2](https://github.com/Hassan4SEO/snuhy-career-studio/releases/tag/v0.1.2) · [التثبيت](#التثبيت) · [تجربة عملية](#تجربة-عملية) · [كتالوج المهارات](SKILLS.md) · [الترخيص](LICENSE)
+[تحميل الإصدار v0.1.2](https://github.com/Hassan4SEO/snuhy-career-studio/releases/tag/v0.1.2) · [التثبيت](#التثبيت) · [المنصات المتوافقة](docs/install/compatibility.md) · [كتالوج المهارات](SKILLS.md) · [الترخيص](LICENSE)
 
 ## ابدأ من المهمة اللي محتاجها
 
@@ -28,6 +30,9 @@ Open-source career skills for Arabic and English resumes, job matching, mock int
 - **ChatGPT** افتح **Plugins → Add → Upload plugin archive**، واختار ملف ZIP واضغط **Add plugin**. من صفحة الإضافة اضغط **Install plugin** ثم **Try in chat**.
 - **Codex** استخدم مسار تثبيت الإضافات المتاح في بيئتك. الحزمة فيها `plugin.json` بصيغة Agent Plugins 1.0.
 - **Claude على الويب** افتح **Plugins → Add → Upload plugin**، واختار نفس ملف ZIP واضغط **Upload**. في شات جديد، اختار الإضافة من **+ → Plugins** ثم اختار المهارة.
+- **Perplexity Computer** افتح **Computer → Skills → Create skill → Upload a skill**، وارفع ملف `SKILL.md` للمهارة اللي محتاجها. [مهارات جاهزة للبدء وطريقة الرفع](docs/install/compatibility.md#perplexity-computer)
+
+**منصات بتدعم تثبيت المهارات في مساحة العمل:** Codex، GitHub Copilot وVS Code، Cursor / Grok Build، Gemini CLI، Google Antigravity، OpenCode، OpenClaw، Windsurf / Devin Local، وCline. [جدول المسارات والوثائق الرسمية](docs/install/compatibility.md#workspace-agent-skills)
 
 [خطوات المنصتين بالصور](docs/install/README.md)
 
@@ -45,6 +50,8 @@ Open-source career skills for Arabic and English resumes, job matching, mock int
 ابدأ بـ[سيرة تجريبية مختلطة](examples/mixed-profile.json) واطلب «راجع السيرة وحدد أهم ٣ تعديلات مع أمثلة من المحتوى». عند توفر إعلان، أضفه واطلب مقارنة كل شرط بالدليل من السيرة، أو جرّب مقابلة تجريبية من خمس أسئلة.
 
 [معاينة التصميم التقليدي](examples/design-previews/classic.html) · [التصميم العصري](examples/design-previews/modern.html) · [التصميم التحريري](examples/design-previews/editorial.html) · [نتيجة فحص قبل وبعد](examples/audit-comparison.json)
+
+<a id="local-cli"></a>
 
 ## تصدير وفحص الملفات محليًا
 
