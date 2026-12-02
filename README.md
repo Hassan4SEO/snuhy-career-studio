@@ -8,7 +8,7 @@ Install the full plugin in ChatGPT or Claude. Use individual `SKILL.md` files in
 
 مشروع مفتوح المصدر من [سنوحي](https://snuhy.com/).
 
-[تحميل الإصدار v0.1.2](https://github.com/Hassan4SEO/snuhy-career-studio/releases/tag/v0.1.2) · [التثبيت](#التثبيت) · [المنصات المتوافقة](docs/install/compatibility.md) · [كتالوج المهارات](SKILLS.md) · [الترخيص](LICENSE) · [Skills.sh](https://www.skills.sh/hassan4seo/snuhy-career-studio)
+[تحميل الإصدار v0.1.2](https://github.com/Hassan4SEO/snuhy-career-studio/releases/tag/v0.1.2) · [جرّبها على ChatGPT من غير تسطيب](https://chatgpt.com/?q=Start%20the%20Snuhy%20Career%20Studio%20demo%20in%20Egyptian%20Arabic.%20Offer%3A%201.%20CV%20review%20with%20three%20priority%20edits%202.%20CV-to-job%20match%20with%20evidence%20and%20gaps%203.%20Mock%20interview%2C%20one%20question%20at%20a%20time.%20Offer%20a%20fictional%20example.%20Ask%20users%20to%20hide%20contact%20details%20before%20uploading%20a%20CV.%20Never%20invent%20experience.%20In%20the%20welcome%20message%2C%20link%20the%20full%20project%3A%20https%3A%2F%2Fgithub.com%2FHassan4SEO%2Fsnuhy-career-studio) · [التثبيت](#التثبيت) · [المنصات المتوافقة](docs/install/compatibility.md) · [كتالوج المهارات](SKILLS.md) · [الترخيص](LICENSE) · [Skills.sh](https://www.skills.sh/hassan4seo/snuhy-career-studio)
 
 ## ابدأ من المهمة اللي محتاجها
 
