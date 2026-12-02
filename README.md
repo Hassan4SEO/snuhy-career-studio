@@ -8,7 +8,7 @@ Install the full plugin in ChatGPT or Claude. Use individual `SKILL.md` files in
 
 مشروع مفتوح المصدر من [سنوحي](https://snuhy.com/).
 
-[تحميل الإصدار v0.1.2](https://github.com/Hassan4SEO/snuhy-career-studio/releases/tag/v0.1.2) · [التثبيت](#التثبيت) · [المنصات المتوافقة](docs/install/compatibility.md) · [كتالوج المهارات](SKILLS.md) · [الترخيص](LICENSE)
+[تحميل الإصدار v0.1.2](https://github.com/Hassan4SEO/snuhy-career-studio/releases/tag/v0.1.2) · [التثبيت](#التثبيت) · [المنصات المتوافقة](docs/install/compatibility.md) · [كتالوج المهارات](SKILLS.md) · [الترخيص](LICENSE) · [Skills.sh](https://www.skills.sh/hassan4seo/snuhy-career-studio)
 
 ## ابدأ من المهمة اللي محتاجها
 
@@ -33,6 +33,14 @@ Install the full plugin in ChatGPT or Claude. Use individual `SKILL.md` files in
 - **Perplexity Computer** افتح **Computer → Skills → Create skill → Upload a skill**، وارفع ملف `SKILL.md` للمهارة اللي محتاجها. [مهارات جاهزة للبدء وطريقة الرفع](docs/install/compatibility.md#perplexity-computer)
 
 **منصات بتدعم تثبيت المهارات في مساحة العمل:** Codex، GitHub Copilot وVS Code، Cursor / Grok Build، Gemini CLI، Google Antigravity، OpenCode، OpenClaw، Windsurf / Devin Local، وCline. [جدول المسارات والوثائق الرسمية](docs/install/compatibility.md#workspace-agent-skills)
+
+**جرّب ٣ مهارات من خلال Skills.sh** لو بتستخدم Codex أو Claude Code أو عميل متوافق مع [Skills CLI](https://www.skills.sh/docs)
+
+```sh
+npx skills add Hassan4SEO/snuhy-career-studio --skill cv-review cv-job-match cv-mock-interview
+```
+
+لعرض كل الـ150 مهارة استخدم `npx skills add Hassan4SEO/snuhy-career-studio --list`.
 
 [خطوات المنصتين بالصور](docs/install/README.md)
 
