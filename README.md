@@ -4,6 +4,8 @@
 
 Open-source career skills for Arabic and English resumes, job matching, mock interviews, and professional client audits.
 
+مشروع مفتوح المصدر من [سنوحي](https://snuhy.com/).
+
 [تحميل الإصدار v0.1.2](https://github.com/Hassan4SEO/snuhy-career-studio/releases/tag/v0.1.2) · [التثبيت](#التثبيت) · [تجربة عملية](#تجربة-عملية) · [كتالوج المهارات](SKILLS.md) · [الترخيص](LICENSE)
 
 ## ابدأ من المهمة اللي محتاجها
