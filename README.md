@@ -1,6 +1,6 @@
-# Snuhy Career Studio — Resume & ATS Agent Skills for Claude, ChatGPT, and Codex
+# Snuhy Career Studio — Resume & ATS Plugin with 150 Agent Skills for Claude, ChatGPT, and Codex
 
-150 open-source **resume and ATS Agent Skills** for **Claude**, **ChatGPT**, and **Codex**. Build Arabic and English CVs, check what a resume parser can read, match job requirements to experience, and practice interviews.
+An open-source **resume and ATS plugin** with **150 Agent Skills** for **Claude**, **ChatGPT**, and **Codex**. Build Arabic and English CVs, check what a resume parser can read, match job requirements to experience, and practice interviews.
 
 إضافة مفتوحة المصدر تضم **150 مهارة** لتصميم السي في ومراجعته، والبحث عن وظائف مناسبة، والتدريب على المقابلات. تقدر تستخدمها لنفسك أو تقدّم بيها خدمة تصميم وفحص للعملاء. [كتالوج المهارات](SKILLS.md)
 
