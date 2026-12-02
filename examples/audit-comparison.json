@@ -1,0 +1,23 @@
+{
+  "fixture": "Synthetic bilingual DOCX moving the contact field from a header part to the body.",
+  "before": {
+    "warnings": [
+      "Header or footer parts exist and are outside the body extract."
+    ],
+    "contact": {
+      "expected": "mona@example.test",
+      "status": "missing",
+      "text_position": null,
+      "unit": null
+    }
+  },
+  "after": {
+    "warnings": [],
+    "contact": {
+      "expected": "mona@example.test",
+      "status": "in_order",
+      "text_position": 37,
+      "unit": 1
+    }
+  }
+}

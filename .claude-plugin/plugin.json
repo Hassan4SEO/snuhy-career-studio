@@ -1,0 +1,10 @@
+{
+  "name": "snuhy-career-studio",
+  "version": "0.1.2",
+  "license": "MIT",
+  "description": "Bilingual resumes, ATS readability, job discovery and fit, interviews, and client services.",
+  "author": {
+    "name": "Snuhy"
+  },
+  "displayName": "Snuhy Career Studio"
+}

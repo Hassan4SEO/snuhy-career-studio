@@ -1,0 +1,34 @@
+{
+  "name": "منى عادل",
+  "headline": "محللة بيانات | Data Analyst",
+  "language": "ar",
+  "paper": "A4",
+  "contact": [
+    "mona@example.test",
+    "Cairo, Egypt"
+  ],
+  "sections": [
+    {
+      "heading": "الخبرة المهنية",
+      "entries": [
+        {
+          "title": "محللة تقارير",
+          "meta": "Northwind Studio | 2022–2025",
+          "bullets": [
+            "راجعت التقارير الشهرية باستخدام SQL وExcel.",
+            "اختصرت إعداد ملف تجريبي من 4 ساعات إلى ساعتين وفق سجل الفريق."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "التعليم",
+      "entries": [
+        {
+          "title": "بكالوريوس إدارة أعمال",
+          "meta": "2021"
+        }
+      ]
+    }
+  ]
+}

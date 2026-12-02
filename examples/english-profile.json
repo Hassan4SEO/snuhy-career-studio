@@ -1,0 +1,34 @@
+{
+  "name": "Jordan Morgan",
+  "headline": "Operations Analyst",
+  "language": "en",
+  "paper": "Letter",
+  "contact": [
+    "jordan@example.test",
+    "Denver, CO"
+  ],
+  "sections": [
+    {
+      "heading": "Experience",
+      "entries": [
+        {
+          "title": "Operations Analyst",
+          "meta": "Harbor Workshop | 2022–2025",
+          "bullets": [
+            "Built a weekly reconciliation report for three locations.",
+            "Reduced manual processing from four hours to two hours per week."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Education",
+      "entries": [
+        {
+          "title": "BSc in Business Analytics",
+          "meta": "2021"
+        }
+      ]
+    }
+  ]
+}

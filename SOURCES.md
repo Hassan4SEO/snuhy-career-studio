@@ -1,0 +1,5 @@
+# Sources and adaptation
+
+- [MCP Market search](https://mcpmarket.com/search?q=resume) led to [Build Tailored Resume](https://mcpmarket.com/tools/skills/build-tailored-resume). The [upstream workflow](https://github.com/SankaiAI/ats-optimized-resume-agent-skill/blob/153209b510e6ca168ab50a6b0d4f19e380979d73/skills/build-tailored-resume/SKILL.md) informed evidence selection and the explainability pass in [tailoring.md](skills/cv-targeted-resume/references/tailoring.md). The distribution includes the [upstream MIT notice](licenses/SankaiAI-MIT.txt).
+- [Resume Tailor ATS Optimizer](https://mcpmarket.com/tools/skills/mp-resume-tailor-ats-optimizer-8ed2b987) and [CV/Resume Builder](https://mcpmarket.com/tools/skills/cv-resume-builder-7) were reviewed as alternatives. Their files are outside this distribution.
+- Vendor reference documents include [Greenhouse parse limitations](https://support.greenhouse.io/hc/en-us/articles/200989175-Unsuccessful-resume-parse) and [Lever parsing](https://help.lever.co/s/article/Understanding-Resume-Parsing). The bundled verifier implements local inspection.
